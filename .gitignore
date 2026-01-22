@@ -1,0 +1,15 @@
+# Node / React
+node_modules/
+build/
+dist/
+
+# .NET
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+*.log
